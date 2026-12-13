@@ -1,5 +1,7 @@
 # Genesys Cloud OAuth connector and API console
 
+**[▶ Open the Genesys Cloud API Console](https://jcliff01.github.io/oauth-connector/)** · [Troubleshooting APIs](https://jcliff01.github.io/oauth-connector/troubleshooting.html)
+
 Two things in one repository:
 
 - **An API console** you open in a web browser. You sign in to Genesys Cloud, then send requests to the Genesys Cloud Platform API and see the answers, without writing any code.
